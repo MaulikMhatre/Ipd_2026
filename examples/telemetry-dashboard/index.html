@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telemetry & Trading Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="control-panel">
+        <div class="panel-left">
+            <h1 class="logo">ELASTIC_TELEMETRY<span>_</span></h1>
+            <div class="engine-toggle">
+                <span class="label">Engine Mode:</span>
+                <button id="btn-route-a" class="mode-btn active">CSS Native (Reflow)</button>
+                <button id="btn-route-b" class="mode-btn">Elastic (Off-Thread)</button>
+            </div>
+        </div>
+        <div class="panel-right">
+            <div class="metrics">
+                <div class="metric-box">
+                    <span class="m-label">FPS</span>
+                    <span id="fps-counter" class="m-value">60</span>
+                </div>
+                <div class="metric-box warning">
+                    <span class="m-label">DROPS</span>
+                    <span id="drop-counter" class="m-value">0</span>
+                </div>
+            </div>
+            <div class="actions">
+                <button id="btn-network-load" class="action-btn">Simulate Network Load</button>
+                <button id="btn-resize-stress" class="action-btn">Resize Stress Test</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="dashboard-viewport">
+        <div id="telemetry-grid" class="telemetry-grid native-mode">
+            <!-- Row 1: Crypto Tickers (Priority 1) -->
+            <div id="card-btc" class="dash-card" data-elastic-node="true" data-elastic-min="240" data-elastic-ideal-w="320" data-elastic-ideal-h="180" data-elastic-priority="1">
+                <div class="card-header"><span class="dot green"></span> BTC/USD</div>
+                <div class="card-body">
+                    <div class="big-value" id="val-btc">64,230.50</div>
+                    <div class="trend up">+2.4%</div>
+                    <div class="log-stream" id="log-btc">Connected to feed...</div>
+                </div>
+            </div>
+            <div id="card-eth" class="dash-card" data-elastic-node="true" data-elastic-min="240" data-elastic-ideal-w="320" data-elastic-ideal-h="180" data-elastic-priority="1">
+                <div class="card-header"><span class="dot green"></span> ETH/USD</div>
+                <div class="card-body">
+                    <div class="big-value" id="val-eth">3,450.20</div>
+                    <div class="trend up">+1.2%</div>
+                    <div class="log-stream" id="log-eth">Connected to feed...</div>
+                </div>
+            </div>
+            <div id="card-sol" class="dash-card" data-elastic-node="true" data-elastic-min="240" data-elastic-ideal-w="320" data-elastic-ideal-h="180" data-elastic-priority="1">
+                <div class="card-header"><span class="dot red"></span> SOL/USD</div>
+                <div class="card-body">
+                    <div class="big-value" id="val-sol">145.80</div>
+                    <div class="trend down">-0.5%</div>
+                    <div class="log-stream" id="log-sol">Connected to feed...</div>
+                </div>
+            </div>
+            <div id="card-xrp" class="dash-card" data-elastic-node="true" data-elastic-min="240" data-elastic-ideal-w="320" data-elastic-ideal-h="180" data-elastic-priority="1">
+                <div class="card-header"><span class="dot green"></span> XRP/USD</div>
+                <div class="card-body">
+                    <div class="big-value" id="val-xrp">0.582</div>
+                    <div class="trend up">+0.1%</div>
+                    <div class="log-stream" id="log-xrp">Connected to feed...</div>
+                </div>
+            </div>
+
+            <!-- Row 2: IoT Metrics (Priority 2) -->
+            <div id="card-iot1" class="dash-card" data-elastic-node="true" data-elastic-min="280" data-elastic-ideal-w="400" data-elastic-ideal-h="220" data-elastic-priority="2">
+                <div class="card-header">Server US-East-1</div>
+                <div class="card-body">
+                    <div class="stat-row"><span>CPU</span> <span id="cpu-iot1">45%</span></div>
+                    <div class="stat-row"><span>MEM</span> <span id="mem-iot1">12GB / 64GB</span></div>
+                    <div class="log-stream" id="log-iot1">System OK</div>
+                </div>
+            </div>
+            <div id="card-iot2" class="dash-card" data-elastic-node="true" data-elastic-min="280" data-elastic-ideal-w="400" data-elastic-ideal-h="220" data-elastic-priority="2">
+                <div class="card-header">Server EU-West-2</div>
+                <div class="card-body">
+                    <div class="stat-row"><span>CPU</span> <span id="cpu-iot2">78%</span></div>
+                    <div class="stat-row"><span>MEM</span> <span id="mem-iot2">45GB / 64GB</span></div>
+                    <div class="log-stream" id="log-iot2">High load warning...</div>
+                </div>
+            </div>
+            <div id="card-iot3" class="dash-card" data-elastic-node="true" data-elastic-min="280" data-elastic-ideal-w="400" data-elastic-ideal-h="220" data-elastic-priority="2">
+                <div class="card-header">Server AP-South-1</div>
+                <div class="card-body">
+                    <div class="stat-row"><span>CPU</span> <span id="cpu-iot3">12%</span></div>
+                    <div class="stat-row"><span>MEM</span> <span id="mem-iot3">8GB / 64GB</span></div>
+                    <div class="log-stream" id="log-iot3">System OK</div>
+                </div>
+            </div>
+
+            <!-- Row 3: GPU Load & Order Books (Priority 3) -->
+            <div id="card-gpu" class="dash-card gpu-card" data-elastic-node="true" data-elastic-min="400" data-elastic-ideal-w="600" data-elastic-ideal-h="280" data-elastic-priority="3">
+                <div class="card-header">AI Training Cluster Load</div>
+                <div class="card-body">
+                    <div class="gpu-grid">
+                        <div class="gpu-node">GPU0: <span id="gpu0">99%</span></div>
+                        <div class="gpu-node">GPU1: <span id="gpu1">98%</span></div>
+                        <div class="gpu-node">GPU2: <span id="gpu2">100%</span></div>
+                        <div class="gpu-node">GPU3: <span id="gpu3">95%</span></div>
+                    </div>
+                    <div class="log-stream console" id="log-gpu">Epoch 45/1000... Loss: 0.042</div>
+                </div>
+            </div>
+            <div id="card-order" class="dash-card order-card" data-elastic-node="true" data-elastic-min="300" data-elastic-ideal-w="480" data-elastic-ideal-h="280" data-elastic-priority="3">
+                <div class="card-header">Live Order Book (BTC)</div>
+                <div class="card-body">
+                    <div class="order-list" id="log-orders">
+                        <div class="order ask">Sell 1.5 @ 64,235.00</div>
+                        <div class="order ask">Sell 0.8 @ 64,234.50</div>
+                        <div class="order mid">Spread: 1.50</div>
+                        <div class="order bid">Buy 2.0 @ 64,233.00</div>
+                        <div class="order bid">Buy 0.5 @ 64,232.00</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Extra padding cards for layout density -->
+            <div id="card-sys1" class="dash-card" data-elastic-node="true" data-elastic-min="200" data-elastic-ideal-w="300" data-elastic-ideal-h="150" data-elastic-priority="4">
+                <div class="card-header">Network Ingress</div>
+                <div class="card-body"><div class="big-value" id="val-net-in">1.2 Gbps</div></div>
+            </div>
+            <div id="card-sys2" class="dash-card" data-elastic-node="true" data-elastic-min="200" data-elastic-ideal-w="300" data-elastic-ideal-h="150" data-elastic-priority="4">
+                <div class="card-header">Network Egress</div>
+                <div class="card-body"><div class="big-value" id="val-net-out">0.8 Gbps</div></div>
+            </div>
+            <div id="card-sys3" class="dash-card" data-elastic-node="true" data-elastic-min="200" data-elastic-ideal-w="300" data-elastic-ideal-h="150" data-elastic-priority="4">
+                <div class="card-header">Active Conns</div>
+                <div class="card-body"><div class="big-value" id="val-conns">12,450</div></div>
+            </div>
+        </div>
+    </main>
+    <script type="module" src="./main.ts"></script>
+</body>
+</html>

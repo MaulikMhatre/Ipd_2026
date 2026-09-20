@@ -1,0 +1,205 @@
+/* ==========================================================================
+   ElasticNav Pure CSS Default Styles
+   Zero-dependency, container-aware navigation component styling
+   ========================================================================== */
+
+.elastic-nav {
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  transition: padding 0.3s cubic-bezier(0.16, 1, 0.3, 1), background 0.3s ease;
+  z-index: 100;
+}
+
+.elastic-nav__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0.75rem 1.5rem;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.elastic-nav__brand {
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.elastic-nav__menu-desktop {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-left: auto;
+}
+
+/* --------------------------------------------------------------------------
+   Accessible Animated Hamburger Toggle Button
+   -------------------------------------------------------------------------- */
+
+.elastic-nav__toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: auto;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: transparent;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 8px;
+  cursor: pointer;
+  color: currentColor;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.elastic-nav__toggle:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+  border-color: rgba(0, 0, 0, 0.2);
+}
+
+.elastic-nav__toggle:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+.elastic-nav__toggle-icon {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 20px;
+  height: 14px;
+  position: relative;
+}
+
+.elastic-nav__toggle-line {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: currentColor;
+  border-radius: 2px;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.2s ease;
+  transform-origin: center;
+}
+
+/* Morphing Hamburger -> X Animation */
+.elastic-nav__toggle--active .elastic-nav__toggle-line--top {
+  transform: translateY(6px) rotate(45deg);
+}
+
+.elastic-nav__toggle--active .elastic-nav__toggle-line--middle {
+  opacity: 0;
+  transform: scaleX(0);
+}
+
+.elastic-nav__toggle--active .elastic-nav__toggle-line--bottom {
+  transform: translateY(-6px) rotate(-45deg);
+}
+
+/* --------------------------------------------------------------------------
+   Drawer Overlay & Backdrop
+   -------------------------------------------------------------------------- */
+
+.elastic-nav__backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.3s ease;
+  z-index: 998;
+}
+
+.elastic-nav__backdrop--open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.elastic-nav__drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(320px, 85vw);
+  background: #ffffff;
+  box-shadow: -8px 0 24px rgba(0, 0, 0, 0.15);
+  transform: translateX(100%);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  padding: 5rem 1.5rem 2rem 1.5rem;
+  box-sizing: border-box;
+}
+
+.elastic-nav__drawer--open {
+  transform: translateX(0);
+}
+
+.elastic-nav__drawer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  width: 100%;
+}
+
+.elastic-nav__drawer-content a {
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: #1f2937;
+  text-decoration: none;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  transition: color 0.2s ease;
+}
+
+.elastic-nav__drawer-content a:hover {
+  color: #2563eb;
+}
+
+/* --------------------------------------------------------------------------
+   Dark Mode Support
+   -------------------------------------------------------------------------- */
+
+@media (prefers-color-scheme: dark) {
+  .elastic-nav {
+    background: rgba(17, 24, 39, 0.85);
+    border-bottom-color: rgba(255, 255, 255, 0.1);
+    color: #f9fafb;
+  }
+
+  .elastic-nav__toggle {
+    border-color: rgba(255, 255, 255, 0.2);
+  }
+
+  .elastic-nav__toggle:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+  }
+
+  .elastic-nav__drawer {
+    background: #111827;
+    color: #f9fafb;
+  }
+
+  .elastic-nav__drawer-content a {
+    color: #e5e7eb;
+    border-bottom-color: rgba(255, 255, 255, 0.08);
+  }
+
+  .elastic-nav__drawer-content a:hover {
+    color: #60a5fa;
+  }
+}

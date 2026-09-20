@@ -1,0 +1,336 @@
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew Heaven Cafe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain-overlay"></div>
+  <!-- Navbar -->
+  <header class="navbar">
+  <a href="index.html" class="navbar-logo">Brew Haven Café</a>
+  <input type="checkbox" id="menu-toggle" class="menu-toggle-cb"> 
+  <label for="menu-toggle" class="burger-box">
+    <span class="burger-line"></span>
+    <span class="burger-line"></span>
+    <span class="burger-line"></span>
+  </label>
+  <nav class="navbar-links">
+    <a href="#" class="nav-item active">Home</a>
+    <a href="about_us.html" class="nav-item">About Us</a>
+    <a href="menu.html" class="nav-item">Menu</a>
+  </nav>
+  <div class="navbar-actions">
+    <a href="about_us.html" class="btn-reserve">Reserve Table</a>
+  </div>
+</header>
+<!-- Hero Section -->
+<section class="hero-section">
+  <div class="hero-content">
+    <h1 class="hero-title">Freshly Brewed Happiness in Every Cup</h1>
+    <p class="hero-subtitle">
+      Experience the perfect blend of artisanal coffee and a cozy atmosphere. 
+      Your daily sanctuary for specialty brews and handcrafted treats.
+    </p>
+    <div class="hero-actions">
+      <a href="menu.html" class="btn-primary">Explore Menu</a>
+      <a href="about_us.html" class="btn-secondary">Book a Table</a>
+    </div>
+  </div>
+</section>
+
+<!-- Features Section -->
+<section class="features-section">
+  <div class="features-container"> 
+    <div id="feat-1" class="feature-card" data-elastic-node="true" data-elastic-min="220" data-elastic-ideal-w="269" data-elastic-ideal-h="300">
+      <div class="icon-wrapper">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 3.5 1 9.8a7 7 0 0 1-9 8.2z"></path>
+          <path d="M9.1 14.1 15 8.3"></path>
+        </svg>
+      </div>
+      <h3 class="feature-title">Fresh Ingredients</h3>
+      <p class="feature-text">Sourced from local farms and premium global growers.</p>
+    </div>
+    <div id="feat-2" class="feature-card" data-elastic-node="true" data-elastic-min="220" data-elastic-ideal-w="269" data-elastic-ideal-h="300">
+      <div class="icon-wrapper">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3"></path>
+          <path d="M3 11v5a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2z"></path>
+          <path d="M5 18v2"></path>
+          <path d="M19 18v2"></path>
+        </svg>
+      </div>
+      <h3 class="feature-title">Cozy Ambience</h3>
+      <p class="feature-text">Designed as your "third place" for comfort and focus.</p>
+    </div>
+    <div id="feat-3" class="feature-card" data-elastic-node="true" data-elastic-min="220" data-elastic-ideal-w="269" data-elastic-ideal-h="300">
+      <div class="icon-wrapper">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 20h.01"></path>
+          <path d="M8.5 16.5a5 5 0 0 1 7 0"></path>
+          <path d="M5 13a10 10 0 0 1 14 0"></path>
+          <path d="M1.5 9.5a15 15 0 0 1 21 0"></path>
+        </svg>
+      </div>
+      <h3 class="feature-title">Free WiFi</h3>
+      <p class="feature-text">High-speed connectivity for work or leisure browsing.</p>
+    </div>
+    <div id="feat-4" class="feature-card" data-elastic-node="true" data-elastic-min="220" data-elastic-ideal-w="269" data-elastic-ideal-h="300">
+      <div class="icon-wrapper">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 2h12v3H6z"></path>
+          <path d="M18 5v13a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5"></path>
+          <path d="M10 14h4"></path>
+          <path d="M7 9h10"></path>
+          <path d="M6 18h12"></path>
+        </svg>
+      </div>
+      <h3 class="feature-title">Expert Baristas</h3>
+      <p class="feature-text">Mastering the art of the perfect pour, every time.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- Menu Section -->
+<section class="menu-section">
+  <div class="menu-header">
+    <h2 class="menu-section-title">Our Signature Selection</h2>
+    <div class="title-underline"></div>
+  </div>  <div class="menu-grid">
+    <div id="menu-1" class="menu-card" data-elastic-node="true" data-elastic-min="240" data-elastic-ideal-w="269" data-elastic-ideal-h="420">
+      <div class="image-container">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNDAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjQwMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnMSIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMyYzE4MTAiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMTgwYzA3Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPHJhZGlhbEdyYWRpZW50IGlkPSJjdXBHcmFkIiBjeD0iNTAlIiBjeT0iNTAlIiByPSI1MCUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjZmRmYmY3Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iODUlIiBzdG9wLWNvbG9yPSIjZTZkNWMzIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2NiYjI5YiIvPgogICAgPC9yYWRpYWxHcmFkaWVudD4KICAgIDxyYWRpYWxHcmFkaWVudCBpZD0iY29mZmVlR3JhZCIgY3g9IjUwJSIgY3k9IjUwJSIgcj0iNTAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iI2Q0YTM3MyIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjcwJSIgc3RvcC1jb2xvcj0iIzhiNWUzNCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiM0YTJjMTEiLz4KICAgIDwvcmFkaWFsR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSI2MDAiIGhlaWdodD0iNDAwIiBmaWxsPSJ1cmwoI2JnMSkiLz4KICA8cGF0aCBkPSJNMCwyODAgUTMwMCwyNjAgNjAwLDI4MCBMNjAwLDQwMCBMMCw0MDAgWiIgZmlsbD0iIzIwMTEwYSIgb3BhY2l0eT0iMC43Ii8+CiAgPGVsbGlwc2UgY3g9IjMwMCIgY3k9IjI1MCIgcng9IjE0MCIgcnk9IjQ1IiBmaWxsPSIjMTQwYTA1IiBvcGFjaXR5PSIwLjUiLz4KICA8ZWxsaXBzZSBjeD0iMzAwIiBjeT0iMjQ1IiByeD0iMTMwIiByeT0iNDAiIGZpbGw9IiNkOWMyYWQiLz4KICA8ZWxsaXBzZSBjeD0iMzAwIiBjeT0iMjQyIiByeD0iMTE1IiByeT0iMzIiIGZpbGw9IiNiODljODIiLz4KICA8ZWxsaXBzZSBjeD0iMzAwIiBjeT0iMjAwIiByeD0iMTAwIiByeT0iNzAiIGZpbGw9InVybCgjY3VwR3JhZCkiLz4KICA8ZWxsaXBzZSBjeD0iMzAwIiBjeT0iMTk4IiByeD0iODgiIHJ5PSI2MCIgZmlsbD0idXJsKCNjb2ZmZWVHcmFkKSIvPgogIDxwYXRoIGQ9Ik0zMDAsMjE1IEMyODAsMTg1IDI1NSwxODAgMjU1LDE2OCBDMjU1LDE1NSAyNzIsMTUwIDI4OCwxNjIgQzMwMCwxNzIgMzAwLDE3MiAzMDAsMTcyIEMzMDAsMTcyIDMwMCwxNzIgMzEyLDE2MiBDMzI4LDE1MCAzNDUsMTU1IDM0NSwxNjggQzM0NSwxODAgMzIwLDE4NSAzMDAsMjE1IFoiIGZpbGw9IiNmZmY4ZjAiIG9wYWNpdHk9IjAuOTIiLz4KICA8cGF0aCBkPSJNMzk1LDE5MCBDNDI1LDE5MCA0MjUsMjI1IDM5MCwyMjUiIHN0cm9rZT0iI2Q5YzJhZCIgc3Ryb2tlLXdpZHRoPSIxNCIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHBhdGggZD0iTTI3MCwxMTAgUTI4MCw5MCAyNzAsNzAiIHN0cm9rZT0iI2ZmZmZmZiIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIiBvcGFjaXR5PSIwLjI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMzAwLDEwNSBRMzEwLDgwIDMwMCw2MCIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjMuNSIgZmlsbD0ibm9uZSIgb3BhY2l0eT0iMC4zIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNMzMwLDExMCBRMzQwLDkwIDMzMCw3MCIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIG9wYWNpdHk9IjAuMjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDx0ZXh0IHg9IjMwMCIgeT0iMzQ1IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCAtYXBwbGUtc3lzdGVtLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjI0IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZTZjY2IyIiBsZXR0ZXItc3BhY2luZz0iMSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U0lHTkFUVVJFIExBVFRFPC90ZXh0Pgo8L3N2Zz4=" alt="Signature Latte" class="item-image">
+        <span class="price-badge">$5.50</span>
+      </div>
+      <div class="card-content">
+        <h3 class="item-title">Signature Latte</h3>
+        <p class="item-description">Velvety steamed milk poured over our double-shot house espresso blend.</p>
+        <button type="button" class="btn-add-order">Add to Order</button>
+      </div>
+    </div>
+    <div id="menu-2" class="menu-card" data-elastic-node="true" data-elastic-min="240" data-elastic-ideal-w="269" data-elastic-ideal-h="420">
+      <div class="image-container">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNDAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjQwMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnRXNwIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzFjMGYwYSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwYTA1MDMiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8cmFkaWFsR3JhZGllbnQgaWQ9ImNyZW1hIiBjeD0iNTAlIiBjeT0iNTAlIiByPSI1MCUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjYzY3ZDM0Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iNjAlIiBzdG9wLWNvbG9yPSIjOGM0YTE3Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzNkMWQwNyIvPgogICAgPC9yYWRpYWxHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9InVybCgjYmdFc3ApIi8+CiAgPGVsbGlwc2UgY3g9IjMwMCIgY3k9IjI0NSIgcng9IjEwMCIgcnk9IjMyIiBmaWxsPSIjZDBiNDlmIi8+CiAgPGVsbGlwc2UgY3g9IjMwMCIgY3k9IjIwMCIgcng9Ijc1IiByeT0iNTIiIGZpbGw9IiNmNGViZTEiLz4KICA8ZWxsaXBzZSBjeD0iMzAwIiBjeT0iMTk4IiByeD0iNjYiIHJ5PSI0NCIgZmlsbD0idXJsKCNjcmVtYSkiLz4KICA8ZWxsaXBzZSBjeD0iMzAwIiBjeT0iMTk2IiByeD0iMjYiIHJ5PSIxOCIgZmlsbD0iI2ZmZmFmNSIvPgogIDxlbGxpcHNlIGN4PSIzMDAiIGN5PSIxOTYiIHJ4PSIxOCIgcnk9IjEyIiBmaWxsPSIjZmZmZmZmIi8+CiAgPHBhdGggZD0iTTM3MCwxOTIgQzM5NSwxOTIgMzk1LDIxOCAzNjYsMjE4IiBzdHJva2U9IiNmNGViZTEiIHN0cm9rZS13aWR0aD0iMTAiIGZpbGw9Im5vbmUiLz4KICA8dGV4dCB4PSIzMDAiIHk9IjM0NSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgLWFwcGxlLXN5c3RlbSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2RkYjg5MiIgbGV0dGVyLXNwYWNpbmc9IjEiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkVTUFJFU1NPIE1BQ0NISUFUTzwvdGV4dD4KPC9zdmc+" alt="Espresso Macchiato" class="item-image">
+        <span class="price-badge">$4.25</span>
+      </div>
+      <div class="card-content">
+        <h3 class="item-title">Espresso Macchiato</h3>
+        <p class="item-description">Bold espresso 'marked' with a single spoonful of silky milk foam.</p>
+        <button type="button" class="btn-add-order">Add to Order</button>
+      </div>
+    </div>
+    <div id="menu-3" class="menu-card" data-elastic-node="true" data-elastic-min="240" data-elastic-ideal-w="269" data-elastic-ideal-h="420">
+      <div class="image-container">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNDAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjQwMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnUGFzIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzNkMjMxNCIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMxZjEwMDciLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImNyb2lzc2FudEdyYWQiIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjZjRhMjYxIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iNTAlIiBzdG9wLWNvbG9yPSIjZTc2ZjUxIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2IwNTIyOCIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICA8L2RlZnM+CiAgPHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9InVybCgjYmdQYXMpIi8+CiAgPGVsbGlwc2UgY3g9IjMwMCIgY3k9IjIyMCIgcng9IjE2MCIgcnk9Ijg1IiBmaWxsPSIjZmRmYmY3Ii8+CiAgPGVsbGlwc2UgY3g9IjMwMCIgY3k9IjIyMCIgcng9IjE0MCIgcnk9IjcwIiBmaWxsPSIjZjRlYmUxIi8+CiAgPHBhdGggZD0iTTE5MCwyMjUgQzIwMCwxNjUgMjYwLDE0MCAzMDAsMTQwIEMzNDAsMTQwIDQwMCwxNjUgNDEwLDIyNSBDNDEwLDI1MCAzNjAsMjY1IDMwMCwyNjUgQzI0MCwyNjUgMTkwLDI1MCAxOTAsMjI1IFoiIGZpbGw9InVybCgjY3JvaXNzYW50R3JhZCkiLz4KICA8cGF0aCBkPSJNMjMwLDIyMCBDMjQwLDE3NSAyODAsMTU1IDMwMCwxNTUgQzMyMCwxNTUgMzYwLDE3NSAzNzAsMjIwIiBzdHJva2U9IiNkNGEzNzMiIHN0cm9rZS13aWR0aD0iNSIgZmlsbD0ibm9uZSIvPgogIDxwYXRoIGQ9Ik0yNjAsMjE1IEMyNzAsMTg1IDI5MCwxNzAgMzAwLDE3MCBDMzEwLDE3MCAzMzAsMTg1IDM0MCwyMTUiIHN0cm9rZT0iI2Y0YTI2MSIgc3Ryb2tlLXdpZHRoPSI0IiBmaWxsPSJub25lIi8+CiAgPHRleHQgeD0iMzAwIiB5PSIzNDUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNlOWM0NmEiIGxldHRlci1zcGFjaW5nPSIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5BUlRJU0FOIFBBU1RSWTwvdGV4dD4KPC9zdmc+" alt="Artisan Pastry" class="item-image">
+        <span class="price-badge">$6.75</span>
+      </div>
+      <div class="card-content">
+        <h3 class="item-title">Artisan Pastry</h3>
+        <p class="item-description">Flaky, butter-layered croissant baked fresh every morning.</p>
+        <button type="button" class="btn-add-order">Add to Order</button>
+      </div>
+    </div>
+    <div id="menu-4" class="menu-card" data-elastic-node="true" data-elastic-min="240" data-elastic-ideal-w="269" data-elastic-ideal-h="420">
+      <div class="image-container">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgNDAwIiB3aWR0aD0iNjAwIiBoZWlnaHQ9IjQwMCI+CiAgPGRlZnM+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9ImJnQ0IiIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdG9wLWNvbG9yPSIjMTQxOTIzIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzBhMGQxNCIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZ2xhc3NHcmFkIiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNmZmZmZmYiIHN0b3Atb3BhY2l0eT0iMC4zIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMjAlIiBzdG9wLWNvbG9yPSIjM2QyMTEwIiBzdG9wLW9wYWNpdHk9IjAuOSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjgwJSIgc3RvcC1jb2xvcj0iIzI0MTMwOCIgc3RvcC1vcGFjaXR5PSIwLjk1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iI2ZmZmZmZiIgc3RvcC1vcGFjaXR5PSIwLjM1Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjQwMCIgZmlsbD0idXJsKCNiZ0NCKSIvPgogIDxyZWN0IHg9IjI0MCIgeT0iOTAiIHdpZHRoPSIxMjAiIGhlaWdodD0iMTkwIiByeD0iMTYiIGZpbGw9InVybCgjZ2xhc3NHcmFkKSIvPgogIDxyZWN0IHg9IjI1NSIgeT0iMTE1IiB3aWR0aD0iMzUiIGhlaWdodD0iMzUiIHJ4PSI2IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjM1IiB0cmFuc2Zvcm09InJvdGF0ZSgxMiAyNzIgMTMyKSIvPgogIDxyZWN0IHg9IjI5NSIgeT0iMTQwIiB3aWR0aD0iMzgiIGhlaWdodD0iMzgiIHJ4PSI2IiBmaWxsPSIjZmZmZmZmIiBvcGFjaXR5PSIwLjMiIHRyYW5zZm9ybT0icm90YXRlKC04IDMxNCAxNTkpIi8+CiAgPHJlY3QgeD0iMjYwIiB5PSIxODAiIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgcng9IjYiIGZpbGw9IiNmZmZmZmYiIG9wYWNpdHk9IjAuMjUiIHRyYW5zZm9ybT0icm90YXRlKDE1IDI4MCAyMDApIi8+CiAgPGxpbmUgeDE9IjI0OCIgeTE9IjEwMCIgeDI9IjI0OCIgeTI9IjI3MCIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iMC40Ii8+CiAgPGxpbmUgeDE9IjMyMCIgeTE9IjUwIiB4Mj0iMjgwIiB5Mj0iMjYwIiBzdHJva2U9IiNlNzZmNTEiIHN0cm9rZS13aWR0aD0iNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPHRleHQgeD0iMzAwIiB5PSIzNDUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkNGEzNzMiIGxldHRlci1zcGFjaW5nPSIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5DT0xEIEJSRVc8L3RleHQ+Cjwvc3ZnPg==" alt="Cold Brew" class="item-image">
+        <span class="price-badge">$5.00</span>
+      </div>
+      <div class="card-content">
+        <h3 class="item-title">Cold Brew</h3>
+        <p class="item-description">Slow-steeped for 18 hours for a smooth, low-acid finish.</p>
+        <button type="button" class="btn-add-order">Add to Order</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!--testimonials-section -->
+<section class="testimonials-section">
+  <div class="testimonials-header">
+    <h2 class="testimonials-title">What Our Guests Say</h2>
+    <div class="title-underline"></div>
+  </div>
+  <div class="testimonials-grid">
+    <div id="testi-1" class="testimonial-card" data-elastic-node="true" data-elastic-min="300" data-elastic-ideal-w="364" data-elastic-ideal-h="240">
+      <div class="star-rating">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+      </div>
+      <p class="testimonial-quote">
+        "The best atmosphere for remote work. The coffee is consistently excellent and the baristas are always so welcoming."
+      </p>
+      <div class="card-divider"></div>
+      <div class="user-profile">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCI+CiAgPGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iNjAiIGZpbGw9IiNlNzZmNTEiLz4KICA8Y2lyY2xlIGN4PSI2MCIgY3k9IjQ1IiByPSIyMiIgZmlsbD0iI2Y0YTI2MSIvPgogIDxwYXRoIGQ9Ik0yMCwxMDUgQzIwLDc4IDQwLDcwIDYwLDcwIEM4MCw3MCAxMDAsNzggMTAwLDEwNSBaIiBmaWxsPSIjMmE5ZDhmIi8+CiAgPHBhdGggZD0iTTM2LDQyIEMzNiwyMCA4NCwyMCA4NCw0MiBDODQsNTIgNzQsNTIgNjAsNTIgQzQ2LDUyIDM2LDUyIDM2LDQyIFoiIGZpbGw9IiMyNjQ2NTMiLz4KPC9zdmc+" alt="Sarah Jenkins" class="user-avatar">
+        <div class="user-meta">
+          <h4 class="user-name">Sarah Jenkins</h4>
+          <span class="user-role">Graphic Designer</span>
+        </div>
+      </div>
+    </div>
+    <div id="testi-2" class="testimonial-card" data-elastic-node="true" data-elastic-min="300" data-elastic-ideal-w="364" data-elastic-ideal-h="240">
+      <div class="star-rating">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+      </div>
+      <p class="testimonial-quote">
+        "Their Cold Brew is genuinely the best in the city. I've become a regular here and it's my favorite morning ritual."
+      </p>
+      <div class="card-divider"></div>
+      <div class="user-profile">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCI+CiAgPGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iNjAiIGZpbGw9IiMyYTlkOGYiLz4KICA8Y2lyY2xlIGN4PSI2MCIgY3k9IjQ1IiByPSIyMiIgZmlsbD0iI2U5YzQ2YSIvPgogIDxwYXRoIGQ9Ik0yMCwxMDUgQzIwLDc4IDQwLDcwIDYwLDcwIEM4MCw3MCAxMDAsNzggMTAwLDEwNSBaIiBmaWxsPSIjMjY0NjUzIi8+CiAgPHBhdGggZD0iTTQyLDM0IEM0MiwyMiA3OCwyMiA3OCwzNCBaIiBmaWxsPSIjMWQzNTU3Ii8+Cjwvc3ZnPg==" alt="Marcus Thorne" class="user-avatar">
+        <div class="user-meta">
+          <h4 class="user-name">Marcus Thorne</h4>
+          <span class="user-role">Software Engineer</span>
+        </div>
+      </div>
+    </div>
+    <div id="testi-3" class="testimonial-card" data-elastic-node="true" data-elastic-min="300" data-elastic-ideal-w="364" data-elastic-ideal-h="240">
+      <div class="star-rating">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+      </div>
+      <p class="testimonial-quote">
+        "I hosted a small book club here and the staff went above and beyond. The pastries are divine!"
+      </p>
+      <div class="card-divider"></div>
+      <div class="user-profile">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAgMTIwIiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCI+CiAgPGNpcmNsZSBjeD0iNjAiIGN5PSI2MCIgcj0iNjAiIGZpbGw9IiNlOWM0NmEiLz4KICA8Y2lyY2xlIGN4PSI2MCIgY3k9IjQ1IiByPSIyMiIgZmlsbD0iI2Y0YTI2MSIvPgogIDxwYXRoIGQ9Ik0yMCwxMDUgQzIwLDc4IDQwLDcwIDYwLDcwIEM4MCw3MCAxMDAsNzggMTAwLDEwNSBaIiBmaWxsPSIjZTc2ZjUxIi8+CiAgPHBhdGggZD0iTTMyLDQ1IEMzMiwxOCA4OCwxOCA4OCw0NSBDODgsNjAgMzIsNjAgMzIsNDUgWiIgZmlsbD0iIzQ1N2I5ZCIvPgo8L3N2Zz4=" alt="Elena Rodriguez" class="user-avatar">
+        <div class="user-meta">
+          <h4 class="user-name">Elena Rodriguez</h4>
+          <span class="user-role">University Professor</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Images Section -->
+<section class="gallery-section">
+  <div class="gallery-header">
+    <h2 class="gallery-title">Life at the Haven</h2>
+    <p class="gallery-subtitle">Follow us @BrewHavenCafe for your daily dose of inspiration.</p>
+  </div>
+  <div class="gallery-grid">
+    <div id="gal-1" class="gallery-item" data-elastic-node="true" data-elastic-min="280" data-elastic-ideal-w="361" data-elastic-ideal-h="361">
+      <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMyYjFlMTYiLz4KICA8Y2lyY2xlIGN4PSIyMDAiIGN5PSIxODAiIHI9IjkwIiBmaWxsPSIjM2QyYTFkIi8+CiAgPGNpcmNsZSBjeD0iMjAwIiBjeT0iMTgwIiByPSI3NSIgZmlsbD0iI2Y3ZjVmMCIvPgogIDxjaXJjbGUgY3g9IjIwMCIgY3k9IjE4MCIgcj0iNjUiIGZpbGw9IiM4YzU4MjgiLz4KICA8cGF0aCBkPSJNMTkwLDE2NSBDMjAwLDE1MCAyMTUsMTUwIDIxMCwxNzAgQzIwNSwxOTAgMTkwLDE5NSAyMDAsMTk1IFoiIGZpbGw9IiNmZmY4ZjAiLz4KICA8cmVjdCB4PSI3MCIgeT0iMjQwIiB3aWR0aD0iMTEwIiBoZWlnaHQ9IjExMCIgcng9IjgiIGZpbGw9IiNmMGVhZTEiLz4KICA8bGluZSB4MT0iODUiIHkxPSIyNjUiIHgyPSIxNTUiIHkyPSIyNjUiIHN0cm9rZT0iI2IwYTA5MCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8bGluZSB4MT0iODUiIHkxPSIyODUiIHgyPSIxNDAiIHkyPSIyODUiIHN0cm9rZT0iI2IwYTA5MCIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8dGV4dCB4PSIyMDAiIHk9IjM3MCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2U2Y2NiMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QXJ0aXNhbiBGbGF0bGF5PC90ZXh0Pgo8L3N2Zz4=" alt="Coffee cup flatlay with notepad on wooden surface" class="gallery-img">
+    </div>
+    <div id="gal-2" class="gallery-item" data-elastic-node="true" data-elastic-min="280" data-elastic-ideal-w="361" data-elastic-ideal-h="361">
+      <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMxYzE5MTciLz4KICA8cGF0aCBkPSJNMTMwLDgwIEwyMjAsODAgTDIwMCwxOTAgTDE1MCwxOTAgWiIgZmlsbD0iI2QxZDVkYiIvPgogIDxwYXRoIGQ9Ik0xODAsMTkwIEMxODAsMjQwIDIyMCwyNjAgMjIwLDI5MCIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjEyIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8ZWxsaXBzZSBjeD0iMjIwIiBjeT0iMzAwIiByeD0iNTUiIHJ5PSIzMCIgZmlsbD0iI2Y0ZWJlMSIvPgogIDxlbGxpcHNlIGN4PSIyMjAiIGN5PSIyOTgiIHJ4PSI0OCIgcnk9IjI0IiBmaWxsPSIjNmY0ZTM3Ii8+CiAgPHRleHQgeD0iMjAwIiB5PSIzNzAiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkZGI4OTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJhcmlzdGEgUG91cjwvdGV4dD4KPC9zdmc+" alt="Barista pouring steamed milk making latte art" class="gallery-img">
+    </div>
+    <div id="gal-3" class="gallery-item" data-elastic-node="true" data-elastic-min="280" data-elastic-ideal-w="361" data-elastic-ideal-h="361">
+      <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMyNzFjMTkiLz4KICA8Y2lyY2xlIGN4PSIyMDAiIGN5PSIxMTAiIHI9Ijc1IiBmaWxsPSIjZjZlMDVlIiBvcGFjaXR5PSIwLjI1Ii8+CiAgPHBvbHlnb24gcG9pbnRzPSIxODAsMjAgMjIwLDIwIDIzMCw3MCAxNzAsNzAiIGZpbGw9IiNkNjllMmUiLz4KICA8bGluZSB4MT0iMjAwIiB5MT0iNzAiIHgyPSIyMDAiIHkyPSIxMjAiIHN0cm9rZT0iI2Y2ZTA1ZSIgc3Ryb2tlLXdpZHRoPSI0Ii8+CiAgPHJlY3QgeD0iMTAwIiB5PSIyNDAiIHdpZHRoPSIyMDAiIGhlaWdodD0iMTUiIHJ4PSI0IiBmaWxsPSIjNGEzMjI1Ii8+CiAgPHJlY3QgeD0iMTMwIiB5PSIyNTUiIHdpZHRoPSIxMiIgaGVpZ2h0PSI5MCIgZmlsbD0iIzM2MjMxOCIvPgogIDxyZWN0IHg9IjI1OCIgeT0iMjU1IiB3aWR0aD0iMTIiIGhlaWdodD0iOTAiIGZpbGw9IiMzNjIzMTgiLz4KICA8dGV4dCB4PSIyMDAiIHk9IjM3MCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2NiZDVlMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+Q296eSBJbnRlcmlvcjwvdGV4dD4KPC9zdmc+" alt="Modern bright industrial cafe interior styling" class="gallery-img">
+    </div>
+    <div id="gal-4" class="gallery-item" data-elastic-node="true" data-elastic-min="280" data-elastic-ideal-w="361" data-elastic-ideal-h="361">
+      <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMyYzFhMGUiLz4KICA8cmVjdCB4PSIxMjAiIHk9IjgwIiB3aWR0aD0iMTYwIiBoZWlnaHQ9IjIzMCIgcng9IjE0IiBmaWxsPSIjZDRhMzczIi8+CiAgPHJlY3QgeD0iMTQwIiB5PSIxMzAiIHdpZHRoPSIxMjAiIGhlaWdodD0iMTAwIiByeD0iOCIgZmlsbD0iI2ZkZmJmNyIvPgogIDx0ZXh0IHg9IjIwMCIgeT0iMTc1IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iODAwIiBmaWxsPSIjMmMxYTBlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5IT1VTRTwvdGV4dD4KICA8dGV4dCB4PSIyMDAiIHk9IjIwMCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjgwMCIgZmlsbD0iI2U3NmY1MSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QkxFTkQ8L3RleHQ+CiAgPHRleHQgeD0iMjAwIiB5PSIzNzAiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNkNGEzNzMiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkhvdXNlIEJsZW5kIEJlYW5zPC90ZXh0Pgo8L3N2Zz4=" alt="Artisanal retail coffee bean packaging bags on shelf" class="gallery-img">
+    </div>
+    <div id="gal-5" class="gallery-item" data-elastic-node="true" data-elastic-min="280" data-elastic-ideal-w="361" data-elastic-ideal-h="361">
+      <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMzODIyMTUiLz4KICA8ZWxsaXBzZSBjeD0iMTQwIiBjeT0iMjAwIiByeD0iNjUiIHJ5PSI0MiIgZmlsbD0iI2U5YzQ2YSIvPgogIDxlbGxpcHNlIGN4PSIyNjAiIGN5PSIyMDAiIHJ4PSI2NSIgcnk9IjQyIiBmaWxsPSIjZjRhMjYxIi8+CiAgPGVsbGlwc2UgY3g9IjIwMCIgY3k9IjE2MCIgcng9IjU1IiByeT0iMzgiIGZpbGw9IiNlNzZmNTEiLz4KICA8dGV4dCB4PSIyMDAiIHk9IjM3MCIgZm9udC1mYW1pbHk9InN5c3RlbS11aSwgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2U5YzQ2YSIgdGV4dC1hbmNob3I9Im1pZGRsZSI+RnJlc2ggUGFzdHJpZXM8L3RleHQ+Cjwvc3ZnPg==" alt="Freshly baked chocolate chip muffins and pastries on display" class="gallery-img">
+    </div>
+    <div id="gal-6" class="gallery-item" data-elastic-node="true" data-elastic-min="280" data-elastic-ideal-w="361" data-elastic-ideal-h="361">
+      <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCI+CiAgPHJlY3Qgd2lkdGg9IjQwMCIgaGVpZ2h0PSI0MDAiIGZpbGw9IiMyNjE5MTQiLz4KICA8cmVjdCB4PSIxNDAiIHk9IjE4MCIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNDAiIHJ4PSIxMCIgZmlsbD0iIzhiNWUzNCIvPgogIDxwb2x5Z29uIHBvaW50cz0iMTIwLDEwMCAyODAsMTAwIDI1MCwxODAgMTUwLDE4MCIgZmlsbD0iI2IwN2Q0YiIvPgogIDxsaW5lIHgxPSIyMDAiIHkxPSI0MCIgeDI9IjIwMCIgeTI9IjEwMCIgc3Ryb2tlPSIjZDRhMzczIiBzdHJva2Utd2lkdGg9IjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxjaXJjbGUgY3g9IjIwMCIgY3k9IjQwIiByPSIxNCIgZmlsbD0iI2U3NmY1MSIvPgogIDx0ZXh0IHg9IjIwMCIgeT0iMzcwIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZDRhMzczIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5BcnRpc2FuIEdyaW5kZXI8L3RleHQ+Cjwvc3ZnPg==" alt="Traditional manual wooden coffee grinder with fresh beans" class="gallery-img">
+    </div>
+  </div>
+</section>
+>
+>
+
+
+
+<!-- newsletter-section -->
+<section class="newsletter-section">
+  <div class="newsletter-content">
+    <h2 class="newsletter-title">Join Our Coffee Community</h2>
+    <p class="newsletter-subtitle">Subscribe to get exclusive offers, brewing tips, and updates on new arrivals.</p>
+    <form class="newsletter-form" action="#" method="POST" onsubmit="event.preventDefault();">
+      <div class="input-wrapper">
+        <input 
+          type="email" 
+          class="newsletter-input" 
+          placeholder="Enter your email address" 
+          required 
+          aria-label="Email address for newsletter"
+        >
+      </div>
+      <button type="submit" class="btn-subscribe">Subscribe</button>
+    </form>
+  </div>
+</section>
+<!-- Footer -->
+<footer class="main-footer">
+  <div class="footer-upper-grid">
+    <div class="footer-col brand-col">
+      <a href="#" class="footer-logo">Brew Haven Café</a>
+      <p class="footer-tagline">
+        Crafting the perfect pour in a sanctuary designed for connection and calm.
+      </p>
+    </div>
+    <div class="footer-col info-col">
+      <h4 class="footer-heading">Contact Details</h4>
+      <address class="footer-address">
+        <p class="address-line">124 Artisan Alley, Heritage District</p>
+        <p class="address-line">Coffee Springs, CO 80202</p>
+        <a href="tel:+13035550192" class="footer-phone">+1 (303) 555-0192</a>
+      </address>
+    </div>
+    <div class="footer-col links-col">
+      <h4 class="footer-heading">Quick Links</h4>
+      <nav class="footer-nav">
+        <a href="index.html" class="footer-link">Home</a>
+        <a href="about_us.html" class="footer-link">About Us</a>
+        <a href="menu.html" class="footer-link">Menu</a>
+      </nav>
+    </div>
+    <div class="footer-col mini-newsletter-col">
+      <h4 class="footer-heading">Newsletter</h4>
+      <p class="newsletter-caption">Join the brew club for exclusive tasting invites.</p>
+      <form class="footer-form" action="#" method="POST" onsubmit="event.preventDefault();">
+        <div class="footer-input-box">
+          <input 
+            type="email" 
+            class="footer-input" 
+            placeholder="Email Address" 
+            required 
+            aria-label="Email address for newsletter shortcut"
+          >
+        </div>
+        <button type="submit" class="btn-send" aria-label="Submit email address">
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M15.854.146a.5.5 0 0 1 .11.54l-5.819 14.547a.75.75 0 0 1-1.329.124l-3.178-4.995L.643 7.184a.75.75 0 0 1 .124-1.33L15.314.037a.5.5 0 0 1 .54.11ZM6.636 10.07l2.761 4.338L14.13 2.576zm6.787-8.201L1.591 6.602l4.339 2.76z"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-lower-bar">
+    <p class="footer-copyright">&copy; 2024 Brew Haven Café. All rights reserved.</p>
+  </div>
+</footer>
+ <script type="module" src="./main.ts"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+

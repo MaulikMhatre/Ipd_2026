@@ -1,0 +1,19 @@
+{
+  "name": "elastic-layout-monorepo",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@9.1.0",
+
+  "scripts": {
+    "build": "pnpm --filter @elastic-layout/core build",
+    "dev": "vite --config examples/simple-demo/vite.config.ts",
+    "dev:simple": "vite --config examples/simple-demo/vite.config.ts",
+    "dev:telemetry": "vite --config examples/telemetry-dashboard/vite.config.ts"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.2",
+    "turbo": "^2.10.6",
+    "typescript": "^5.4.5",
+    "vite": "^5.2.0"
+  }
+}
