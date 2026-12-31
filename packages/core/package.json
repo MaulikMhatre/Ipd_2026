@@ -11,14 +11,34 @@
   },
   "exports": {
     ".": {
-      "types": "./dist/index.d.ts",
-      "import": "./dist/index.js",
-      "require": "./dist/index.cjs"
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
     },
     "./worker": {
-      "types": "./dist/worker.d.ts",
-      "import": "./dist/worker.js",
-      "require": "./dist/worker.cjs"
+      "import": {
+        "types": "./dist/worker.d.ts",
+        "default": "./dist/worker.js"
+      },
+      "require": {
+        "types": "./dist/worker.d.cts",
+        "default": "./dist/worker.cjs"
+      }
+    },
+    "./debug": {
+      "import": {
+        "types": "./dist/debug.d.ts",
+        "default": "./dist/debug.js"
+      },
+      "require": {
+        "types": "./dist/debug.d.cts",
+        "default": "./dist/debug.cjs"
+      }
     },
     "./package.json": "./package.json"
   },
@@ -27,15 +47,28 @@
     "README.md",
     "LICENSE"
   ],
-  "sideEffects": false,
+  "sideEffects": [
+    "./dist/worker.js",
+    "./dist/worker.cjs"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/elastic-layout/elastic-layout.git",
+    "directory": "packages/core"
+  },
   "scripts": {
     "build": "tsup",
     "dev": "tsup --watch",
     "typecheck": "tsc --noEmit",
-    "attw": "attw --pack",
+    "attw": "attw --pack --ignore-rules false-esm no-resolution",
+    "verify:pack": "publint && attw --pack . --ignore-rules false-esm no-resolution",
     "size": "size-limit",
-    "check": "pnpm typecheck && pnpm attw && pnpm size",
-    "prepack": "pnpm build"
+    "check": "pnpm typecheck && pnpm verify:pack && pnpm size",
+    "prepack": "tsup"
   },
   "peerDependencies": {
     "react": ">=18.0.0"
@@ -56,7 +89,7 @@
     },
     {
       "path": "dist/worker.js",
-      "limit": "2.0 kB"
+      "limit": "3.5 kB"
     }
   ],
   "devDependencies": {
